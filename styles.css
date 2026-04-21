@@ -6,7 +6,7 @@
 
 body {
   font-family: Arial, sans-serif;
-  background: #0c0901; /* gris azulado oscuro */
+  background: #0c0901;
   color: #e2e8f0;
 }
 
@@ -24,7 +24,7 @@ margin-bottom: 30px;
   background-color: #020617;
 }
 
-/* contenido arriba */
+
 .header * {
   position: relative;
   z-index: 1;
@@ -37,7 +37,7 @@ nav a {
 }
 
 nav a:hover {
-  color: #ff7300; /* verde neón suave */
+  color: #ff7300; 
 }
 
 .hero {
@@ -46,8 +46,6 @@ nav a:hover {
   align-items: center;
   justify-content: center;
   text-align: center;
-
-  /* fondo con overlay */
   background: linear-gradient(rgba(2, 6, 23, 0.236), rgba(2,6,23,0.95)),
               url("./imagenes/hero_img.png");
   background-size: cover;
@@ -145,7 +143,7 @@ section {
   border-radius: 6px;
 }
 
-/* BOTÓN (aquí el toque pro 🔥) */
+
 button {
   padding: 10px 20px;
   border: 1px solid #ff7300;
